@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>📸 ایتوری</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <h1>📸 ایتوری</h1>
+  </div>
+
+  <div class="register">
+    <input type="text" id="username" placeholder="نام کاربری...">
+    <button onclick="registerUser()">ورود/ثبت‌نام</button>
+  </div>
+
+  <div class="upload-section hidden" id="uploadSection">
+    <input type="file" id="storyFile" accept="image/*,video/*">
+    <button onclick="uploadStory()">آپلود استوری</button>
+  </div>
+
+  <div class="stories" id="stories"></div>
+
+  <div id="viewer" class="viewer hidden">
+    <span class="close" onclick="closeViewer()">×</span>
+    <img id="viewerImg" src="" alt="">
+    <video id="viewerVideo" controls></video>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

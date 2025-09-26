@@ -1,0 +1,79 @@
+body {
+  font-family: tahoma, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+.navbar {
+  background: #007bff;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.upload-section {
+  text-align: center;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #28a745;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.stories {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.story {
+  width: 60px;
+  height: 60px;
+  border: 3px solid #007bff;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.story img, .story video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.viewer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.viewer img, .viewer video {
+  max-width: 90%;
+  max-height: 80%;
+}
+
+.hidden { display: none; }
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
